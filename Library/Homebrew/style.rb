@@ -122,6 +122,7 @@ module Homebrew
         --force-exclusion
       ]
       args << "--autocorrect-all" if fix
+      args << "--disable-uncorrectable" if fix
 
       args += ["--extra-details"] if verbose
 
